@@ -1,0 +1,30 @@
+{"id":"s001","query":"멜로디에서 motive와 fragment는 어떻게 다른가?","gold_block_ids":["p0132_text_0380","p0141_text_0410"],"category":"korean_concept_melody","notes":"Natural Korean concept query without Figure label."}
+{"id":"s002","query":"Bach Invention 1에서 fragment a를 확대해서 발전시키는 예시는 어디에 있나?","gold_block_ids":["page_0142_score_000","page_0138_score_000"],"category":"korean_score_melody","notes":"Fragment a augmentation example."}
+{"id":"s003","query":"fragment b의 inversion이 G major cadence로 이어지는 예시를 찾아줘","gold_block_ids":["page_0142_score_001"],"category":"mixed_score_melody","notes":"Fragment b inversion/cadence example."}
+{"id":"s004","query":"phrase는 motive와 다르게 왜 formal unit을 완성하는 느낌을 주나?","gold_block_ids":["p0142_text_0414"],"category":"mixed_concept_form","notes":"Phrase concept."}
+{"id":"s005","query":"minor scale에는 natural, harmonic, melodic 세 종류가 있다는 설명","gold_block_ids":["p0023_text_0115","page_0023_score_000"],"category":"english_concept_scale","notes":"Minor scale types."}
+{"id":"s006","query":"가락단음계는 올라갈 때와 내려갈 때 어떻게 다른가?","gold_block_ids":["p0023_text_0116","page_0023_score_001"],"category":"korean_concept_scale","notes":"Melodic minor ascending/descending."}
+{"id":"s007","query":"중간 C는 높은음자리표와 낮은음자리표에서 어디에 표기되는가?","gold_block_ids":["page_0015_score_000","page_0015_score_001"],"category":"korean_clef_register","notes":"Middle C clef/register."}
+{"id":"s008","query":"minor key signature는 parallel major에서 어떻게 구할 수 있나?","gold_block_ids":["p0024_text_0120"],"category":"mixed_concept_key_signature","notes":"Parallel minor key signature rule."}
+{"id":"s009","query":"cadence의 네 가지 기본 유형 V-I, IV-I, V-vi, V는 무엇인가?","gold_block_ids":["p0057_text_0226"],"category":"mixed_concept_cadence","notes":"Cadence definitions."}
+{"id":"s010","query":"정격종지 authentic cadence가 Star-Spangled Banner에서 어떻게 나타나는지 예시","gold_block_ids":["page_0058_score_000"],"category":"korean_score_cadence","notes":"Authentic cadence example."}
+{"id":"s011","query":"i-VII-VI-VII 진행은 Andalusian progression과 어떤 관련이 있나?","gold_block_ids":["p0108_text_0325","page_0109_score_001"],"category":"mixed_harmony_progression","notes":"i-VII-VI-VII explanation and example."}
+{"id":"s012","query":"Rolling In The Deep에서 c: i VII VI VII 진행을 보여주는 예시","gold_block_ids":["page_0109_score_001"],"category":"mixed_score_pop_harmony","notes":"Work + Roman numerals."}
+{"id":"s013","query":"Barber Adagio for Strings의 4-3 suspension 비화성음 예시","gold_block_ids":["page_0125_score_000"],"category":"mixed_score_nct","notes":"Suspension/non-chord tone example."}
+{"id":"s014","query":"texture에서 vertical element와 horizontal element는 무엇을 뜻하나?","gold_block_ids":["p0180_text_0516"],"category":"mixed_concept_texture","notes":"Texture definition."}
+{"id":"s015","query":"Mozart String Quartet K.428에서 Violin I, Violin II, Viola, Cello가 나오는 texture 예시","gold_block_ids":["page_0182_score_000"],"category":"mixed_score_texture","notes":"Part labels/string quartet."}
+{"id":"s016","query":"It+6 Fr+6 Ger+6 증6화음을 3도 쌓기로 비교하는 자료","gold_block_ids":["page_0287_score_000"],"category":"mixed_symbolic_harmony","notes":"Augmented sixth chord catalog."}
+{"id":"s017","query":"독일 증6화음이 minor에서 V chord로 진행하는 예","gold_block_ids":["p0291_text_0747","page_0290_score_000"],"category":"korean_symbolic_harmony","notes":"Ger+6 to V in minor."}
+{"id":"s018","query":"fully diminished seventh chord는 왜 네 개의 key를 암시할 수 있나?","gold_block_ids":["p0337_text_0837","page_0338_score_000"],"category":"english_concept_modulation","notes":"Fully diminished seventh resolutions."}
+{"id":"s019","query":"Beethoven Pathétique에서 fully diminished seventh pivot chord로 enharmonic modulation 하는 예","gold_block_ids":["page_0339_score_001"],"category":"mixed_score_modulation","notes":"Pathétique pivot chord."}
+{"id":"s020","query":"third species counterpoint에서는 cantus firmus 한 음에 몇 개의 quarter note를 쓰나?","gold_block_ids":["p0427_text_1087"],"category":"mixed_concept_counterpoint","notes":"Third species rule."}
+{"id":"s021","query":"fifth species counterpoint는 1종부터 4종까지를 어떻게 섞는가?","gold_block_ids":["p0429_text_1091","page_0429_score_001"],"category":"mixed_concept_counterpoint","notes":"Fifth species definition and example."}
+{"id":"s022","query":"대위법에서 consecutive fifths와 octaves를 피해야 하는 예시","gold_block_ids":["page_0427_score_000","page_0390_score_001"],"category":"korean_score_counterpoint","notes":"Counterpoint consecutive intervals example."}
+{"id":"s023","query":"jazz chord-scale relationship은 chord tones와 extensions에서 어떻게 찾나?","gold_block_ids":["p0458_text_1181"],"category":"mixed_concept_jazz","notes":"Chord-scale relationship method."}
+{"id":"s024","query":"tritone substitution에서 bII7이 V7을 대신하는 원리","gold_block_ids":["p0454_text_1161","page_0454_score_002"],"category":"mixed_symbolic_jazz","notes":"Tritone substitution."}
+{"id":"s025","query":"Debussy Danse profane가 Lydian mode로 시작하는 예시","gold_block_ids":["p0464_text_1201","page_0464_score_001"],"category":"mixed_score_mode","notes":"Lydian mode example."}
+{"id":"s026","query":"12음 음악에서 P, R, I, RI row form을 쓰는 방법","gold_block_ids":["p0494_text_1306","page_0494_score_001"],"category":"korean_concept_set_theory","notes":"Twelve-tone row forms."}
+{"id":"s027","query":"Stravinsky Septet에서 repeated pitches를 포함한 normal form과 prime form 예","gold_block_ids":["page_0497_score_001","page_0497_score_002"],"category":"mixed_score_set_theory","notes":"Set theory normal/prime form."}
+{"id":"s028","query":"Piano Phase에서 basic twelve-note pattern이 phase shifting 되는 예시","gold_block_ids":["p0502_text_1334","page_0502_score_001"],"category":"mixed_score_minimalism","notes":"Piano Phase / phase shifting."}
+{"id":"s029","query":"C2에서 시작하는 overtone series는 어떤 음고 자료인가?","gold_block_ids":["page_0392_score_000"],"category":"mixed_score_pitch_material","notes":"Overtone series."}
+{"id":"s030","query":"C6, Cm6, C(add9), Cm(add9), C6/9 같은 jazz chord label 예시","gold_block_ids":["page_0448_score_001"],"category":"mixed_symbolic_jazz","notes":"Jazz chord labels."}

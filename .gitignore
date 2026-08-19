@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Source PDFs and generated OCR/preprocessing outputs are excluded from the public portfolio repo.
+*.pdf
+*_ocr.pdf
+*_preprocessed/
+*_preprocessed_final/
+*_preprocessed.abc/
+outputs/
+pilot_annotation/runs/
+pilot_annotation/.python_deps/
+pilot_annotation/.ocr_deps/
+pilot_annotation/.easyocr_models/
+
+# Local experiment logs.
+*.log
+*.sqlite
+*.db

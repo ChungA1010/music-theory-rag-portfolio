@@ -1,0 +1,25 @@
+{"id":"q001","query":"Figure 11.3.2","gold_block_ids":["page_0142_score_000"],"category":"deterministic_label","notes":"Exact figure lookup: Development of fragment a in Invention 1."}
+{"id":"q002","query":"Figure 11.3.3","gold_block_ids":["page_0142_score_001"],"category":"deterministic_label","notes":"Exact figure lookup: Development of fragment b in Invention 1."}
+{"id":"q003","query":"Table 21.7.9","gold_block_ids":["page_0301_table_003"],"category":"deterministic_label","notes":"Exact table lookup."}
+{"id":"q004","query":"Figure 31.4.1","gold_block_ids":["page_0448_score_001"],"category":"deterministic_label","notes":"Exact chord-label figure lookup."}
+{"id":"q005","query":"Figure 7.4.1","gold_block_ids":["page_0058_score_000"],"category":"deterministic_label","notes":"Exact figure lookup: Star-Spangled Banner authentic cadence."}
+{"id":"q006","query":"Barber Adagio 4-3 suspension example","gold_block_ids":["page_0125_score_000"],"category":"symbolic_semantic","notes":"Actual excerpt with 4-3 suspension/non-chord tone context."}
+{"id":"q007","query":"Samuel Barber Adagio for Strings Figure 10.9.3","gold_block_ids":["page_0125_score_000"],"category":"work_caption","notes":"Caption/work lookup."}
+{"id":"q008","query":"Mozart Oboe Concerto arrival on G as tonic","gold_block_ids":["page_0325_score_002"],"category":"semantic_annotation","notes":"Sequential modulation example with arrival on G as tonic."}
+{"id":"q009","query":"Beethoven Pathétique fully diminished seventh pivot chord","gold_block_ids":["page_0339_score_001"],"category":"work_symbolic","notes":"Enharmonic modulation / fully diminished seventh pivot chord."}
+{"id":"q010","query":"Augmented sixth chords stacked in thirds It+6 Fr+6 Ger+6","gold_block_ids":["page_0287_score_000"],"category":"symbolic","notes":"Symbol-heavy augmented sixth chord query."}
+{"id":"q011","query":"German augmented sixth chord progressing to V in minor","gold_block_ids":["page_0290_score_000","p0291_text_0747"],"category":"symbolic_semantic","notes":"Allows either Schubert example or explanatory text with Ger+6 to V."}
+{"id":"q012","query":"C6 Cm6 C add9 Cm add9 C6/9 Cm6/9","gold_block_ids":["page_0448_score_001"],"category":"symbolic","notes":"Chord-label exact symbols."}
+{"id":"q013","query":"tritone substitution bII7 substituting for V7","gold_block_ids":["page_0454_score_002","p0454_text_1161"],"category":"symbolic","notes":"Jazz harmony tritone substitution."}
+{"id":"q014","query":"Debussy Danse profane Lydian mode","gold_block_ids":["page_0464_score_001","p0464_text_1201"],"category":"work_semantic","notes":"Mode/example lookup."}
+{"id":"q015","query":"Piano Phase basic twelve note pattern phase shifting","gold_block_ids":["page_0502_score_001","p0502_text_1334"],"category":"work_semantic","notes":"Minimalism / phase shifting query."}
+{"id":"q016","query":"overtone series starting on C2","gold_block_ids":["page_0392_score_000"],"category":"caption_semantic","notes":"Overtone series figure."}
+{"id":"q017","query":"Stravinsky Septet series normal form repeated pitches","gold_block_ids":["page_0497_score_001","page_0497_score_002"],"category":"set_theory","notes":"Set theory pitch-material query."}
+{"id":"q018","query":"12 tone row P R I RI row forms","gold_block_ids":["page_0494_score_001"],"category":"set_theory","notes":"Twelve-tone row forms."}
+{"id":"q019","query":"Orlando di Lasso Expectatio Justorum fifth species counterpoint","gold_block_ids":["page_0429_score_001"],"category":"topic_domain","notes":"Counterpoint/work lookup."}
+{"id":"q020","query":"species counterpoint avoid consecutive fifths and octaves","gold_block_ids":["page_0427_score_000"],"category":"topic_domain","notes":"Counterpoint rule example."}
+{"id":"q021","query":"3-2 son clave rhythm Pretty Thing","gold_block_ids":["page_0212_score_000"],"category":"rhythm","notes":"Rhythm-only/clave example."}
+{"id":"q022","query":"Rolling In The Deep c: i VII VI VII","gold_block_ids":["page_0109_score_001"],"category":"symbolic_work","notes":"Roman numeral progression and work title."}
+{"id":"q023","query":"Mozart Piano Sonata K.331 phrase a period example","gold_block_ids":["page_0161_score_000"],"category":"work_caption","notes":"Form/period example."}
+{"id":"q024","query":"Mozart String Quartet K.428 Violin I Violin II Viola Cello","gold_block_ids":["page_0182_score_000"],"category":"part_labels","notes":"Part labels and string quartet caption."}
+{"id":"q025","query":"middle C treble clef bass clef ledger line","gold_block_ids":["page_0015_score_000","page_0015_score_001"],"category":"clef_register","notes":"Clef/register concept query."}

@@ -1,0 +1,8 @@
+numpy
+opencv-python
+pymupdf
+pdfplumber
+pillow
+tqdm
+music21
+docling
