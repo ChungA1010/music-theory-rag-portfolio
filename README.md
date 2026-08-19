@@ -4,6 +4,12 @@ An experimental retrieval-augmented generation pipeline for music-theory textboo
 
 The project focuses on a practical reliability problem: a music-theory assistant should not invent page numbers, figure references, score images, or ABC notation. The pipeline therefore separates document preprocessing, retrieval, context assembly, answer drafting, and citation validation.
 
+## At a Glance
+
+**What I did:** Built a grounded RAG pipeline for score-heavy music-theory PDFs, covering preprocessing, structured metadata, BM25 retrieval, reranking, context assembly, and citation validation.
+
+**Result:** Achieved Recall@5/10 = 1.0000 and MRR = 0.8622 on the semantic dev/regression set while documenting the limits of non-held-out evaluation.
+
 ## Why This Project
 
 Music-theory PDFs are harder than plain text documents because the useful evidence is split across prose, figure labels, tables, score images, captions, Roman numerals, chord symbols, and sometimes extracted ABC notation.
